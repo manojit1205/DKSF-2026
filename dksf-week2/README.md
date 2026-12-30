@@ -2,7 +2,7 @@
 
 Dr. Kalam Silicon Forge, Cohort 1 · Session A Wednesday 9 December 2026 · Session B Saturday 12 December 2026
 
-Name: [Your name]    College: [College]    Pair partner: [Partner name]
+Name: Manojit Das    College: Rashtriya Raksha University (RRU), Gandhinagar    Pair partner: Individual (Self)
 
 The RV32I instruction set is a contract between software and hardware. The compiler promises to
 produce only these 32-bit instruction words, and the chip promises to do exactly what the spec says
