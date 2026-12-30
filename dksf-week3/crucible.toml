@@ -1,0 +1,10 @@
+[workspace]
+name = "dksf-week3"
+id = "dksf-week3-0b3a4cbc"
+environment = "dksf-week3"
+environments = [ "dksf-week3",]
+
+[workspace.metadata]
+managed = false
+created_at = "2026-12-30T19:05:53.925943+00:00"
+created_by = "crucible-core"
