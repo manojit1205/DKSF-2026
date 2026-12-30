@@ -2,7 +2,11 @@
 
 Dr. Kalam Silicon Forge, Cohort 1 · Session A Wednesday 16 December 2026 · Session B Saturday 19 December 2026
 
-Name: [Your name]    College: [College]    Pair partner: [Partner name]
+**Name:** Manojit Das
+
+**College:** Rashtriya Raksha University (RRU), Gandhinagar
+
+**Pair partner:** Individual (Self)
 
 Until now everything you built had **no memory**: the outputs depended only on the inputs at that
 moment. This week your blocks **remember**. You will build:
